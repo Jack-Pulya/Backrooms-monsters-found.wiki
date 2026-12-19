@@ -78,4 +78,5 @@
 **Wretches**
 
 <img width="480" height="270" alt="2026-12-19_18 30 41" src="https://github.com/user-attachments/assets/fb2a038a-a770-45a6-a9fe-fa82ec2ba596" />
+
 # End of list
