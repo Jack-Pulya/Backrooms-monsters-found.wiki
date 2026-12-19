@@ -1,6 +1,6 @@
 # Archive B.E.A.C.O.N
 
-A bacteria is a creature you’ll have a hard time escaping from;<br>it can sense you from dozens of blocks away and is already poised to attack before you even realize what’s standing in front of you.
+A bacteria is a creature you’ll have a hard time escaping from;<br>It can sense you from dozens of blocks away and is already poised to attack before you even realize what’s standing in front of you.
 
 # Ways to escape
 There are several ways to save yourself:
