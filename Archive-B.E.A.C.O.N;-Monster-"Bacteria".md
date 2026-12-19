@@ -14,10 +14,18 @@ There are several ways to save yourself:
 
 <img width="640" height="360" alt="2026-12-19_17 42 15" src="https://github.com/user-attachments/assets/5b77f0be-439d-4dda-aff8-545cfa191fc8" />
 
+**front view**
+
 <img width="640" height="360" alt="2026-12-19_19 06 29" src="https://github.com/user-attachments/assets/457d0d09-71ed-4358-9ab5-e3a9d310e218" />
+
+**front view**
 
 <img width="640" height="360" alt="2026-12-19_19 06 32" src="https://github.com/user-attachments/assets/18ba3b6d-af22-4dae-9984-7b48c87f472e" />
 
+**side profile**
+
 <img width="640" height="360" alt="2026-12-19_19 06 37" src="https://github.com/user-attachments/assets/075be324-284d-4e60-bdd8-157d71032f20" />
 
-# End of archive monster "Bacteria";
+**rear profile**
+
+ **End of archive monster "Bacteria";**
