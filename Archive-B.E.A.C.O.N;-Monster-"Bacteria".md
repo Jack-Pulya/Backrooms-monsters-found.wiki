@@ -18,8 +18,6 @@ There are several ways to save yourself:
 | **Attack Damage** | 30 | 15 hearts (Base damage) |
 | **Follow Range** | 30 | 30 blocks |
 
-<img width="640" height="360" alt="2026-12-19_17 42 15" src="https://github.com/user-attachments/assets/5b77f0be-439d-4dda-aff8-545cfa191fc8" />
-
 <img width="640" height="360" alt="2026-12-19_19 06 29" src="https://github.com/user-attachments/assets/457d0d09-71ed-4358-9ab5-e3a9d310e218" />
 
 **front view**
