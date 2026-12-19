@@ -12,6 +12,8 @@ There are several ways to save yourself:
 | 3 | Accept your fate. | — |
 | 4 | Find a spot where the monster can’t get in. | — |
 
+## Characteristics
+
 | Attribute | Value | Notes / In-game equivalent |
 | :--- | :--- | :--- |
 | **Health** | 60 | 30 hearts |
