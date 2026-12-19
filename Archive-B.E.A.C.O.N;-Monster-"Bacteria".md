@@ -8,9 +8,15 @@ There are several ways to save yourself:
 | № | Course of action | Description / note |
 | :--- | :--- | :--- |
 | 1 | Climb to a great height where the monster can’t reach you | Though it’s unlikely you’ll last long without any food... |
-| 2 | Try to get at least 40+ blocks away | Maybe you’ll get lucky? |
+| 2 | Try to get at least 30+ blocks away | Maybe you’ll get lucky? |
 | 3 | Accept your fate. | — |
 | 4 | Find a spot where the monster can’t get in. | — |
+
+| Attribute | Value | Notes / In-game equivalent |
+| :--- | :--- | :--- |
+| **Health** | 60 | 30 hearts |
+| **Attack Damage** | 30 | 15 hearts (Base damage) |
+| **Follow Range** | 30 | 30 blocks |
 
 <img width="640" height="360" alt="2026-12-19_17 42 15" src="https://github.com/user-attachments/assets/5b77f0be-439d-4dda-aff8-545cfa191fc8" />
 
