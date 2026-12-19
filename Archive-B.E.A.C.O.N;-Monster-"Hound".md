@@ -1,6 +1,6 @@
 # Archive B.E.A.C.O.N
 
-The "Hound" is a mutated dog with a human head and a canine body.<br>Because of its high running speed, escaping it is difficult - though still possible. Its bite isn't particularly painful and is survivable, especially if you are well-equipped.<br>Keep in mind, however, that since it is a dog, it might lunge at you and knock you off your feet.
+The "Hound" is a mutated dog with a human head and a canine body.<br>Because of its high running speed, escaping it is difficult - though still possible. <br>Keep in mind, however, that since it is a dog, it might lunge at you and knock you off your feet.
 
 # Ways to escape
 There are several ways to save yourself:
@@ -10,6 +10,8 @@ There are several ways to save yourself:
 | 1 | Run away | It will be difficult, but it is possible. |
 | 2 | Climb to a high vantage point that the hound cannot reach | Finding such a spot will be hard, and since the creature will likely lie in wait, you run a greater risk of dying from starvation than at the hands of the monster. |
 | 3 | Try to fight back | Since it is still, at its core, a dog, there is a chance you could injure - or, if luck is on your side, even kill - it. But never forget: it is always capable of killing you. |
+
+## Characteristics
 
 | Attribute | Value | Notes / In-game equivalent |
 | :--- | :--- | :--- |
