@@ -2,7 +2,7 @@
 
 **Here you can find all the information about the monsters.<br>Below is a list indicating which monsters were added,<br>improved,<br>or already present in the mod prior to the release of version 2.0.0.**
 
-**a total of 16 monsters**
+**In total, we have 16 monsters (actually, I wanted 18 - well, there are more than 16, since the still-life subjects have 3 models each, but I’m counting them as a single type!)**
 # list:
 **Bacteria**
 
