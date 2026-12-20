@@ -10,7 +10,7 @@ Welcome to the official **Backrooms: Monsters Found** database. Here you can acc
 
 | | |
 | :---: | :---: |
-| **[Bacteria](#)**<br><img width="380" alt="Bacteria" src="https://github.com/user-attachments/assets/b6b5d0d7-7aeb-4401-978e-d184629864fb" /> | **[Hound](#)**<br><img width="380" alt="Hound" src="https://github.com/user-attachments/assets/1fa4b8b0-6f5c-4426-bf47-933714c2c10b" /> |
+| **[Bacteria](/03.-Archive-B.E.A.C.O.N;-Monster-"Bacteria")**<br><img width="380" alt="Bacteria" src="https://github.com/user-attachments/assets/b6b5d0d7-7aeb-4401-978e-d184629864fb" /> | **[Hound](#)**<br><img width="380" alt="Hound" src="https://github.com/user-attachments/assets/1fa4b8b0-6f5c-4426-bf47-933714c2c10b" /> |
 | **[Partygoer](#)**<br><img width="380" alt="Partygoer" src="https://github.com/user-attachments/assets/62916dd0-8777-4eaa-8311-595202e2eaa7" /> | **[Clump](#)**<br><img width="380" alt="Clump" src="https://github.com/user-attachments/assets/eadb2ee9-a23f-4ad7-9266-9f76fd64f9a8" /> |
 | **[Skin Stealer](#)**<br><img width="380" alt="Skin Stealer" src="https://github.com/user-attachments/assets/3a2db1f6-872b-45c9-9d4e-60e543c5544f" /> | **[Stalker](#)**<br><img width="380" alt="Stalker" src="https://github.com/user-attachments/assets/ca15236c-3f81-4377-b315-723e600e55a0" /> |
 | **[Smiler](#)**<br><img width="380" alt="Smiler" src="https://github.com/user-attachments/assets/0dcc8d48-0301-44ca-9cdb-0d3172f5e7ad" /> | **[Smiler (Darkness)](#)**<br><img width="380" alt="Smiler Dark" src="https://github.com/user-attachments/assets/c120f3d6-5e38-488f-bcb4-efdf4df9ec42" /> |
