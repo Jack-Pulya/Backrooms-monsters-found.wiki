@@ -2,7 +2,7 @@
 
 **Here you can find all the information about the monsters.<br>Below is a list indicating which monsters were added,<br>improved,<br>or already present in the mod prior to the release of version 2.0.0.**
 
-**In total, we have 16 monsters (actually, I wanted 18 - well, there are more than 16, since the still-life subjects have 3 models each, but I’m counting them as a single type!)**
+**In total, we have 16 monsters (actually, I wanted 18 - well, technically there are more than 16, since the still-life subjects have 3 models each, but I’m counting them as a single type!)**
 # list:
 **Bacteria**
 
@@ -28,12 +28,12 @@
 <img width="480" height="270" alt="2026-12-19_17 43 25" src="https://github.com/user-attachments/assets/3a2db1f6-872b-45c9-9d4e-60e543c5544f" />
 
 
-**stalker**
+**Stalker**
 
 <img width="480" height="270" alt="2026-12-19_17 43 07" src="https://github.com/user-attachments/assets/ca15236c-3f81-4377-b315-723e600e55a0" />
 
 
-**smiler**
+**Smiler**
 
 <img width="480" height="270" alt="2026-12-19_17 43 35" src="https://github.com/user-attachments/assets/0dcc8d48-0301-44ca-9cdb-0d3172f5e7ad" />
 
