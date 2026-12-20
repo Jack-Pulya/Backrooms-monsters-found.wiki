@@ -1,6 +1,6 @@
 # Archive B.E.A.C.O.N
 
-As for the "party-goers" - we haven’t determined what they actually are:<br>a distinct species or mutated humans. One thing is certain: they aren’t as friendly as they might appear. If you see them, run - immediately!
+As for the "Partygoers" - we haven’t determined what they actually are:<br>a distinct species or mutated humans. One thing is certain: they aren’t as friendly as they might appear. If you see them, run - immediately!
 
 # Ways to escape
 There are several ways to save yourself:
