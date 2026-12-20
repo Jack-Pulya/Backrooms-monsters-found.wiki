@@ -1,6 +1,6 @@
 ###  ARCHIVE B.E.A.C.O.N.
 
- [Home](wiki)
+ [Home](Home)
  <br>[How to Install](01.-How-install%3F)
  <br>[Sanity System](02.-Sanity)
 
