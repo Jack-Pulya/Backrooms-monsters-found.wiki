@@ -1,8 +1,8 @@
 ###  ARCHIVE B.E.A.C.O.N.
 
  [Home](Home)
- <br>[How to Install](01.-How-install%3F)
- <br>[Sanity System](02.-Sanity)
+ <br>[01. How to Install](01.-How-install%3F)
+ <br>[02. Sanity System](02.-Sanity)
 
 <details>
 <summary><b> Entities</b></summary>
