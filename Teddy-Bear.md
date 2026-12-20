@@ -1,8 +1,5 @@
 # Archive B.E.A.C.O.N
 
-The item known as "Teddy Bear" is a soft pink teddy bear that serves no combat purpose whatsoever. What we do know for certain is that Kitty loves it.
-# How to use
-There is only one way to use this item:
 <table align="right">
   <tr>
     <th>Teddy Bear</th>
@@ -12,11 +9,16 @@ There is only one way to use this item:
   </tr>
 </table>
 
+The item known as "Teddy Bear" is a soft pink teddy bear that serves no combat purpose whatsoever. What we do know for certain is that Kitty loves it.
+### How to use
+There is only one way to use this item:
 | № | Course of action | Description / note |
 | :--- | :--- | :--- |
 | 1 | Find Kitty | Locate the entity known as **Kitty** |
 | 2 | Gift the Teddy Bear | Right-Click on **Kitty** while holding the Pink Plushie to give it to her. |
 | 3 | Collect your reward | Kitty will peacefully disappear, leaving behind an **Enchanted Golden Apple**. |
+
+<img width="640" height="360" alt="trade" src="https://github.com/user-attachments/assets/524e333b-8a48-4d5e-84df-274b34a44358" />
 
 ## Characteristics
 
