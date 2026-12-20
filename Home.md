@@ -4,7 +4,7 @@ This is the official wiki for the Backrooms: Monsters Found mod.<br>Have questio
 
 **You can find a database of all monsters, mechanics, and items here.**<br>**You can view all the monsters in the "Registered Entities" list.**
 
-> **Database Note:** Currently tracking **16 primary entities** (with **23 distinct models** in total, including variants and 3 different forms for Still Lifes).
+> **Database Note:** Currently tracking **16 primary entities** (with **20 distinct models** in total, including variants and 3 different forms for Still Lifes).
 # Registered Entities
 
 | | |
