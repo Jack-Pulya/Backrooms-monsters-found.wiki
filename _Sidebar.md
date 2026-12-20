@@ -2,7 +2,7 @@
 
  [Home](Home)
  <br>[01. How to Install](01.-How-install%3F)
- <br>[02. Sanity System](wiki/02.-Sanity-System)
+ <br>[02. Sanity System](02.-Sanity-System)
 
 <details>
 <summary><b> Entities</b></summary>
